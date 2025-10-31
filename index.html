@@ -1,0 +1,72 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>X_Lany_X Casino — v6</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="assets/logo.png" alt="logo" class="logo">
+      <div class="brand-text">
+        <div class="site-title">X_Lany_X Casino</div>
+      </div>
+    </div>
+    <div class="balance-bar">
+      <span id="globalBalance">Баланс: 0 💸</span>
+      <button id="recharge">Пополнить баланс</button>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <button class="tab active" data-tab="slots">Слоты</button>
+    <button class="tab" data-tab="roulette">Рулетка</button>
+  </nav>
+
+  <main class="main">
+    <section id="slots" class="panel active">
+      <h2>Слоты</h2>
+      <div class="slot-machine card">
+        <div class="reels" id="reels">
+          <div class="reel" id="sr0"><div class="cell">🍒</div></div>
+          <div class="reel" id="sr1"><div class="cell">🍋</div></div>
+          <div class="reel" id="sr2"><div class="cell">⭐</div></div>
+        </div>
+        <div class="controls">
+          <input id="bet" type="number" min="1" step="1" value="10" />
+          <button id="spin">Крутить</button>
+        </div>
+        <div class="status" id="slotStatus"></div>
+      </div>
+    </section>
+
+    <section id="roulette" class="panel">
+      <h2>Рулетка</h2>
+      <div class="roulette card">
+        <div class="canvas-wrap">
+          <canvas id="wheelCanvas" width="420" height="420"></canvas>
+          <div class="wheel-pointer">▼</div>
+        </div>
+        <div class="roulette-controls">
+          <div class="color-choice" id="colorChoice">
+            <button data-color="red">Красное</button>
+            <button data-color="black">Чёрное</button>
+            <button data-color="green">Зелёное</button>
+          </div>
+          <input id="rbet" type="number" min="1" step="1" value="10" />
+          <div style="display:flex;gap:8px;align-items:center">
+            <button id="spinRoulette">Крутить рулетку</button>
+            <button id="clearChoice" class="secondary">Сброс</button>
+            <div id="rouletteResult" class="result">Выпало: —</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<script src="js/main_v5.js"></script>
+</body>
+</html>

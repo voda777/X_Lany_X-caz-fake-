@@ -1,0 +1,30 @@
+
+:root{--bg:#070914;--card:#0f1720;--accent:#d6b75b;--muted:#9aa3b2}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,var(--bg),#031021);color:#edf2fb;min-height:100vh}
+.header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#0b1220;border-bottom:1px solid rgba(255,255,255,0.03)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:48px}
+.brand-text .site-title{font-weight:700;font-size:18px}
+.balance-bar{display:flex;align-items:center;gap:10px}
+#recharge{background:var(--accent);border:none;color:#071018;padding:8px 12px;border-radius:8px;cursor:pointer}
+.nav{display:flex;gap:8px;justify-content:center;padding:12px;background:transparent}
+.tab{background:transparent;border:1px solid transparent;color:var(--muted);padding:8px 12px;border-radius:8px;cursor:pointer}
+.tab.active{color:var(--accent);border-color:rgba(214,183,91,0.08);background:rgba(214,183,91,0.03)}
+.main{padding:18px;display:flex;flex-direction:column;gap:18px;align-items:center}
+.card{background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);width:720px;max-width:95%}
+.reels{display:flex;gap:12px;justify-content:center}
+.reel{width:100px;height:100px;border-radius:12px;background:linear-gradient(180deg,#08101a,#07101b);display:flex;align-items:center;justify-content:center;font-size:42px;border:1px solid rgba(255,255,255,0.03);overflow:hidden;position:relative}
+.cell{height:100px;display:flex;align-items:center;justify-content:center;width:100%}
+.controls{display:flex;align-items:center;gap:10px;margin-top:12px}
+.controls input{padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;width:100px}
+.roulette .canvas-wrap{position:relative;display:flex;align-items:center;justify-content:center}
+.wheel-pointer{position:absolute;top:12px;font-size:28px;color:var(--accent);pointer-events:none}
+.color-choice{display:flex;gap:8px;margin-bottom:8px}
+.color-choice button{padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--muted);cursor:pointer}
+.color-choice button.active{background:var(--accent);color:#071018}
+.color-choice button.disabled{opacity:0.45;pointer-events:none}
+.result{margin-left:8px;color:var(--accent);font-weight:700}
+.panel{display:none}
+.panel.active{display:block}
+@media (max-width:800px){.card{width:100%}.reels{gap:8px}.reel{width:72px;height:72px;font-size:32px}.cell{height:72px}}
